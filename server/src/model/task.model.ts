@@ -1,0 +1,15 @@
+export interface Task{
+    id:string,
+    project_id:string|null,
+    title:string,
+    description:string|null,
+    section_id:string|null,
+    date_start:string,
+    date_end:string|null,
+    repeat_id:string|null,
+    parent_id:string|null,
+    is_completed:boolean,
+    label_id:string|null,
+    piority_id:string|null,
+    user_id:string,
+}
